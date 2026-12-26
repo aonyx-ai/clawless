@@ -18,7 +18,7 @@ rakko-check-msrv = { git = "https://github.com/aonyx-ai/rakko", rev = "b37baacbe
 rakko-cli = { git = "https://github.com/aonyx-ai/rakko", rev = "b37baacbe88841f4ad4eac106321ef57f3ba3381" }
 rakko-format-json = { git = "https://github.com/aonyx-ai/rakko", rev = "b37baacbe88841f4ad4eac106321ef57f3ba3381" }
 rakko-format-markdown = { git = "https://github.com/aonyx-ai/rakko", rev = "b37baacbe88841f4ad4eac106321ef57f3ba3381" }
-rakko-format-rust = { git = "https://github.com/aonyx-ai/rakko", rev = "b37baacbe88841f4ad4eac106321ef57f3ba3381" }
+rakko-format-rust = { git = "https://github.com/aonyx-ai/rakko", rev = "40840f7b87babc4e37c8ec5afe5ef6c7d64a9dfc" }
 rakko-format-toml = { git = "https://github.com/aonyx-ai/rakko", rev = "b37baacbe88841f4ad4eac106321ef57f3ba3381" }
 rakko-format-yaml = { git = "https://github.com/aonyx-ai/rakko", rev = "b37baacbe88841f4ad4eac106321ef57f3ba3381" }
 rakko-lint-github-actions = { git = "https://github.com/aonyx-ai/rakko", rev = "b37baacbe88841f4ad4eac106321ef57f3ba3381" }
